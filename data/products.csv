@@ -1,0 +1,11 @@
+product_id,name,category,price,inventory_count
+1,Aurora Lamp,Home Decor,59.0,121
+2,Breeze Fan,Home Appliances,120.0,45
+3,Cloud Pillow,Bedding,35.0,166
+4,Delta Sneakers,Footwear,95.0,100
+5,Echo Earbuds,Electronics,150.0,185
+6,Flux Smartwatch,Electronics,220.0,183
+7,Glide Backpack,Accessories,70.0,117
+8,Horizon Jacket,Apparel,140.0,172
+9,Ion Blender,Kitchen,88.0,74
+10,Jolt Powerbank,Electronics,45.0,42
